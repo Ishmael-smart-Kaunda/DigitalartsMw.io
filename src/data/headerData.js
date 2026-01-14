@@ -17,13 +17,13 @@ export default[
                },
                {
                   slideImages:[
-                    {src: 'public/images/Hero Images/student1.jpg',
+                    {src: '/images/Hero Images/student1.jpg',
                      alt: 'student one '
                     },
-                    {src: 'public/images/Hero Images/student2.webp',
+                    {src: '/images/Hero Images/student2.webp',
                      alt:'student two'
                     },
-                    {src: 'public/images/Hero Images/student3.jpg',
+                    {src: '/images/Hero Images/student3.jpg',
                      alt:'student 3'
                     }
                   ]
